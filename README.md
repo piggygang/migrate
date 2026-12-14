@@ -1,3 +1,5 @@
+> Moved to [piggygang/applications](https://github.com/piggygang/applications) → [`apps/migrate`](https://github.com/piggygang/applications/tree/main/apps/migrate)
+
 # Piggy Migration
 
 Swap your Piggy SOL Gang piggy to the new Piggy Gang art. Swaps are not open yet: the picker lists a wallet's Piggy SOL Gang from the PiggyGang Indexer and previews the new art each pair makes, and the server route that builds and co-signs a swap comes next. Its eligibility rules live in `lib/rules.ts` and are provisional until PIG-183 records the decided rules here.
